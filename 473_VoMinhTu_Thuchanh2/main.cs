@@ -20,40 +20,55 @@ namespace _473_VoMinhTu_Thuchanh2
         {
             T frm = new T();
             frm.ShowDialog();
+
         }
         private void btnFrom1_Click(object sender, EventArgs e)
         {
+            this.Hide();
             OpenForm<Bai1>();
+            this.Show();
         }
 
         private void Frm2_Click(object sender, EventArgs e)
         {
+            this.Hide();
             OpenForm<Bai2>();
+            this.Show();
         }
 
         private void Frm3_Click(object sender, EventArgs e)
         {
+            this.Hide();
             OpenForm<Bai3>();
+            this.Show();
         }
 
         private void Frm4_Click(object sender, EventArgs e)
         {
+            this.Hide();
             OpenForm<Bai4>();
+            this.Show();
         }
 
         private void Frm5_Click(object sender, EventArgs e)
         {
+            this.Hide();
             OpenForm<Bai5>();
+            this.Show();
         }
 
         private void Frm6_Click(object sender, EventArgs e)
         {
+            this.Hide();
             OpenForm<Bai6>();
+            this.Show();
         }
 
         private void Frm7_Click(object sender, EventArgs e)
         {
+            this.Hide();
             OpenForm<Bai7>();
+            this.Show();
         }
     }
 }

@@ -31,8 +31,9 @@ namespace _473_VoMinhTu_Thuchanh2
                 txtKetQua.Text = res.ToString();
                 txtKetQua.ReadOnly = true;
             }
-            catch(Exception ex) {
-                MessageBox.Show("Nhập số không hợp lệ hoặc ô nhập không được để trống");
+            catch (Exception ex) 
+            {
+                MessageBox.Show("Nhập số không hợp lệ hoặc ô nhập không được để trống: "+ ex.Message);
             }
         }
     }

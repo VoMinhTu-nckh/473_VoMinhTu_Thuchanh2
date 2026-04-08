@@ -24,9 +24,9 @@ namespace _473_VoMinhTu_Thuchanh2
                 int number = Convert.ToInt32(txtGiaTri.Text);
                 lbxDanhSachSoNguyen.Items.Add(number);
             }
-            catch (Exception ex)
+            catch(Exception ex)
             {
-                MessageBox.Show("Nhập số không hợp lệ");
+                MessageBox.Show("Nhập số không hợp lệ: "+ ex.Message);
             }
         }
 
